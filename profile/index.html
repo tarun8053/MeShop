@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  width: 80vw;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-top: 20px;
+}
+
+input {
+  display: block;
+  padding: 15px;
+  font-size: 18px;
+  margin: 10px auto;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.btn {
+  width: 25%;
+  display: block;
+  margin: 10px auto;
+  background: #000;
+  color: #fff;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #333;
+}
+
+#error {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 15px;
+  color: red;
+}
+
+/* TABLET */
+@media (max-width: 992px) {
+  .container {
+    width: 90vw;
+  }
+  input {
+    width: 80%;
+    font-size: 16px;
+  }
+  .btn {
+    width: 40%;
+    font-size: 16px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .container {
+    width: 95vw;
+    padding: 10px;
+  }
+  input {
+    width: 90%;
+    font-size: 16px;
+  }
+  .btn {
+    width: 60%;
+    font-size: 16px;
+    padding: 12px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  input {
+    width: 95%;
+    font-size: 15px;
+  }
+  .btn {
+    width: 70%;
+    font-size: 15px;
+  }
+  h1 {
+    font-size: 20px;
+  }
+}
+
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>My Profile</h1>
+
+      <input type="text" placeholder="Email" id="email" disabled />
+
+      <input type="text" placeholder="First Name" id="fname" />
+      <input type="text" placeholder="Last Name" id="lname" />
+      <button class="btn" id="save_Info">Save Info</button>
+
+      <h1>Edit Password</h1>
+      <input type="password" placeholder="Old Password" id="oPassword">
+      <input type="password" placeholder="New Password" id="nPassword">
+      <input type="password" placeholder="Confirm Password" id="confirmPassword">
+      <button class="btn" id="change-password">Change Password</button>
+
+      <button class="btn" id="logout">Logout</button>
+
+      <div id="error"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

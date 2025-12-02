@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MeShop.</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <nav>
+      <div class="brand">
+        <a href="/">MeShop.</a>
+      </div>
+
+      <div class="nav-items">
+        <a href="/">Home</a>
+        <a href="\Login-signup\login.html">Login</a>
+        <a href="\Login-signup\index.html">Signup</a>
+        <a href="\cart\index.html">My Cart</a>
+        <a href="\profile\index.html">Profile</a>
+      </div>
+
+      <div class="hamburger">☰</div>
+    </nav>
+
+    <div class="mobile-menu">
+      <a href="/">Home</a>
+      <a href="/Login-signup/login.html">Login</a>
+      <a href="/Login-signup/index.html">Signup</a>
+      <a href="/cart/index.html">My Cart</a>
+      <a href="/profile/index.html">Profile</a>
+    </div>
+
+    <main>
+      <aside>
+        <section>
+          <title>Colors</title>
+          <ul>
+            <li><input id="red" type="checkbox" /><label for="red">Red</label></li>
+            <li><input id="blue" type="checkbox" /><label for="blue">Blue</label></li>
+            <li><input id="green" type="checkbox" /><label for="green">Green</label></li>
+            <li><input id="black" type="checkbox" /><label for="black">Black</label></li>
+            <li><input id="white" type="checkbox" /><label for="white">White</label></li>
+          </ul>
+        </section>
+
+        <section>
+          <title>Sizes</title>
+          <ul>
+            <li><input id="s" type="checkbox" /><label for="s">S</label></li>
+            <li><input id="m" type="checkbox" /><label for="m">M</label></li>
+            <li><input id="l" type="checkbox" /><label for="l">L</label></li>
+            <li><input id="xl" type="checkbox" /><label for="xl">XL</label></li>
+          </ul>
+        </section>
+
+        <section>
+          <title>Rating</title>
+          <input type="range" id="range" min="0" max="5" value="0" list="values" />
+          <datalist id="values">
+            <option value="0" label="0"></option>
+            <option value="1"></option>
+            <option value="2"></option>
+            <option value="3"></option>
+            <option value="4"></option>
+            <option value="5" label="5"></option>
+          </datalist>
+        </section>
+
+        <section>
+          <title>Price Range</title>
+          <ul>
+            <li><input id="0-25" type="checkbox" /><label for="0-25">$0–$25</label></li>
+            <li><input id="25-50" type="checkbox" /><label for="25-50">$25–$50</label></li>
+            <li><input id="50-100" type="checkbox" /><label for="50-100">$50–$100</label></li>
+            <li><input id="100on" type="checkbox" /><label for="100on">$100+</label></li>
+          </ul>
+        </section>
+      </aside>
+
+      <main-content>
+        <input type="text" placeholder="Search" id="searchInput"/>
+
+        <div class="filters">
+          <div class="filter active" id="all">All</div>
+          <div class="filter" id="men">Mens</div>
+          <div class="filter" id="womens">Womens</div>
+          <div class="filter" id="jewellery">Jewellery</div>
+          <div class="filter" id="electronics">Electronics</div>
+        </div>
+
+        <section>
+          <title>Products</title>
+          <div class="items" id="itemsContainer"></div>
+        </section>
+      </main-content>
+    </main>
+
+    <script src="script.js"></script>
+
+    <script>
+      const ham = document.querySelector(".hamburger");
+      const mobileMenu = document.querySelector(".mobile-menu");
+
+      ham.addEventListener("click", () => {
+        mobileMenu.classList.toggle("show");
+      });
+    </script>
+
+  </body>
+</html>

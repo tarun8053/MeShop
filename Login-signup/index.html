@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>MeShop.</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+.conatainer{
+  height: 100vh;
+  width: 100vw;
+}
+#nav{
+  width: 100%;
+  background: #000;
+  color: rgb(240, 7, 7);
+  padding: 17px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#home{
+  font-size: 20px;
+  margin-right: 20px;
+  color: white;
+  cursor: pointer;
+}
+.detail{
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+.detail input{
+  width: 70%;
+  padding: 9px;
+  font-size: 17px;
+  margin: 10px;
+}
+#btn{
+  width: 70%;
+  padding: 9px;
+  font-size: 17px;
+  margin: 10px;
+  background: #000;
+  color: aliceblue;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+#btn:hover{
+  background: #343131;
+}
+#error{
+  color: red;
+  font-size: 18px;
+}
+#sucesses{
+  color: greenyellow;
+  font-size: 18px;
+}
+
+@media (max-width: 992px) {
+  .detail input{
+    width: 80%;
+    font-size: 16px;
+  }
+  #btn{
+    width: 80%;
+    font-size: 16px;
+  }
+  #home{
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .detail{
+    padding: 15px;
+  }
+  .detail input{
+    width: 90%;
+    font-size: 16px;
+  }
+  #btn{
+    width: 90%;
+    font-size: 16px;
+  }
+  #nav{
+    padding: 14px;
+  }
+  #home{
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 480px) {
+  .detail input{
+    width: 95%;
+    font-size: 15px;
+  }
+  #btn{
+    width: 95%;
+    font-size: 15px;
+  }
+  #home{
+    font-size: 16px;
+  }
+}
+
+    </style>
+
+    <div class="conatainer">
+      <nav id="nav">
+            <div id="logo"><h1>MeShop</h1></div>
+            <div id="home">Go to Home</div>
+        </nav>
+      <div class="detail">
+        <h1>SignUp</h1>
+        <input type="text" id="name" placeholder="First Name">
+      <input type="text" id="lname" placeholder="Last Name">
+      <input type="email" id="email" placeholder="Email-ID">
+      <input type="password" id="pass" placeholder="Password">
+       <input type="password" id="cpass" placeholder="Confirm Password">
+       <button id="btn">Submit</button>
+       <div id="error"></div>
+       <div id="sucesses"></div>
+      </div>
+      
+    </div>
+
+
+    <script src="script.js">
+
+    </script>
+  </body>
+</html>

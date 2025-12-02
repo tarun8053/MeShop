@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;  
+}
+#nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000;
+    color: azure;
+    width: 100%;
+    height: 60px;
+}
+.logo{
+    color: red;
+    margin-left: 30px;
+}
+.detail ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;  
+    font-size: 20px;
+    margin-right: 20px;
+}
+.lo{
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+.lo:hover{
+    text-decoration: underline;
+    color: gray;
+}
+.detail-container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.login-signup{
+    height: 90%;
+    width: 50%;
+    border: none;
+    padding: 5%;
+}
+.img-section{
+    height: 100%;
+    width: 70%;
+    border: none;
+}
+img{
+    height: 100%;
+    width: 100%;
+}
+#heading{
+    font-size: 60px;
+    font-weight: 600;
+}
+.btns{
+    display: flex;
+}
+.btn{
+    padding: 10px;
+    font-size: 18px;
+    width: 200px;
+    border: 1px solid black;
+    margin: 10px;
+}
+.Login{
+    background: #000;
+    color: aliceblue;
+    transition: all 0.4s ease;
+}
+.Login:hover{
+    background: whitesmoke;
+    color: black;
+}
+.Sign-up{
+    background: whitesmoke;
+    color: black;
+    transition: all 0.4s ease;
+}
+.Sign-up:hover{   
+    background: #000;
+    color: aliceblue;
+}
+
+@media (max-width: 992px) {
+    #heading {
+        font-size: 40px;
+    }
+    .login-signup {
+        width: 55%;
+        padding: 3%;
+    }
+    .img-section {
+        width: 45%;
+    }
+    .btn {
+        width: 150px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .detail ul {
+        gap: 10px;
+        font-size: 16px;
+        margin-right: 10px;
+    }
+    #heading {
+        font-size: 32px;
+        text-align: center;
+    }
+    .detail-container {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+    .login-signup {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+    .img-section {
+        width: 100%;
+        height: 40%;
+    }
+    .btns {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .btn {
+        width: 160px;
+        margin: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    #heading {
+        font-size: 26px;
+    }
+    .detail ul {
+        font-size: 14px;
+        gap: 6px;
+    }
+    .btn {
+        width: 140px;
+        font-size: 15px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav id="nav">
+            <div class="logo"><h1>MeShop.</h1></div>
+            <div class="detail">
+                <ul>
+                    <li class="lo"  id="loginNav">Login</li>
+                    <li class="lo" id="signupNav">Sign-up</li>
+                </ul>
+            </div>
+        </nav>
+        <div class="detail-container">
+            <div class="login-signup">
+                <h1 id="heading">Me Shop</h1>
+                <p>MeShop brings together carefully selected products to enhance your lifestyle. Designed with simplicity and ease in mind, our store offers an elegant shopping experience that centers around quality, transparency, and comfort.</p>
+                <div class="btns">
+                 <button id="loginBtn" class="btn Login">Login</button>
+                <button id="signupBtn" class="btn Sign-up">Sign-up</button>
+               </div>
+            </div>
+            <div class="img-section">
+                <img src="https://github.com/jayeshsadhwani99/f3-project/blob/main/landingPagePic.png?raw=true" alt="">
+            </div>
+        </div>
+    </div>
+    <script>
+       const loginNav = document.getElementById("loginNav");
+const loginBtn = document.getElementById("loginBtn");
+
+const signupNav = document.getElementById("signupNav");
+const signupBtn = document.getElementById("signupBtn");
+
+function goLogin() {
+    window.location.href = "Login-signup/login.html";
+}
+
+function goSignup() {
+    window.location.href = "Login-signup/index.html";
+}
+
+loginNav.addEventListener("click", goLogin);
+loginBtn.addEventListener("click", goLogin);
+
+signupNav.addEventListener("click", goSignup);
+signupBtn.addEventListener("click", goSignup);
+
+    </script>
+</body>
+</html>

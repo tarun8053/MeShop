@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.login-constainer{
+    height: 100vh;
+    width: 100vw;
+    color: black;
+}
+.box{
+    height: 100vh;
+    width: 100vw;
+    color: black;
+    padding: 20px;
+}
+.login-constainer input{
+    display: block;
+    padding: 15px;
+    font-size: 20px;
+    margin: 10px;
+    width: 70%;
+    font-weight: 400;
+    color: black;
+}
+#nav{
+    width: 100%;
+    background: #000;
+    color: rgb(240, 7, 7);
+    padding: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#login-btn{
+    width: 19%;
+    background: #000;
+    color: aliceblue;
+    padding: 15px;
+    font-size: 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 9px;
+    transition: all 0.3s ease;
+}
+#login-btn:hover{
+    transform: translateY(10px);
+}
+#home{
+    font-size: 20px;
+    margin-right: 20px;
+    color: white;
+    cursor: pointer;
+}
+#error{
+    color: red;
+    font-size: 19px;
+    font-weight: 500;
+    margin: 10px;
+}
+#login{
+    color: rgb(68, 240, 16);
+    font-size: 19px;
+    font-weight: 500;
+    margin: 10px;
+}
+
+@media (max-width: 992px) {
+    .login-constainer input{
+        width: 80%;
+        font-size: 18px;
+    }
+    #login-btn{
+        width: 40%;
+        font-size: 18px;
+    }
+    #home{
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .box{
+        padding: 15px;
+    }
+    .login-constainer input{
+        width: 90%;
+        font-size: 17px;
+    }
+    #login-btn{
+        width: 60%;
+        font-size: 17px;
+        padding: 13px;
+    }
+    #home{
+        font-size: 17px;
+    }
+    #nav{
+        padding: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-constainer input{
+        width: 95%;
+        font-size: 16px;
+    }
+    #login-btn{
+        width: 70%;
+        font-size: 16px;
+        padding: 12px;
+    }
+    #home{
+        font-size: 16px;
+    }
+}
+
+    </style>
+</head>
+<body>
+    <div class="login-constainer">
+        <nav id="nav">
+            <div id="logo"><h1>MeShop</h1></div>
+            <div id="home">Go to Home</div>
+        </nav>
+        
+        <div class="box">
+            <h1>Login</h1>
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="pass" placeholder="Password">
+        <button id="login-btn">Login</button>
+        <div id="error"></div>
+        <div id="login"></div>
+        </div>
+       
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>

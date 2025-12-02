@@ -1,0 +1,317 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+input[type="range"] {
+  width: 100%;
+  height: 2px;
+  margin: 1rem auto;
+}
+
+datalist {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: sticky;
+  z-index: 100;
+  top: 0;
+  background-color: black;
+  border-bottom: 1px solid white;
+  padding: 1rem;
+  font-size: 1rem;
+}
+
+nav .brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav .nav-items a {
+  margin: 0 1rem;
+}
+
+main {
+  display: flex;
+  height: 100vh;
+}
+
+main aside {
+  flex: 0.2;
+  background-color: black;
+  color: white;
+  height: 100vh;
+  position: fixed;
+  padding-top: 1rem;
+  width: 11rem;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+main aside::-webkit-scrollbar {
+  width: 6px;
+}
+
+main aside::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 10px;
+}
+
+main main-content {
+  display: block;
+  width: 100%;
+  margin-left: 11rem;
+}
+
+aside section {
+  padding: 1rem;
+  border-bottom: 1px solid white;
+}
+
+aside section:last-child {
+  border-bottom: none;
+}
+
+aside section title {
+  display: block;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+aside section li {
+  margin-bottom: 0.75rem;
+}
+
+aside section label {
+  cursor: pointer;
+  margin-left: 0.25rem;
+}
+
+main-content {
+  padding: 1rem;
+  position: relative;
+}
+
+main-content input {
+  padding: 1rem;
+  width: 100%;
+  position: relative;
+  font-size: 1rem;
+}
+
+main-content .filters {
+  display: flex;
+  margin-top: 1rem;
+  gap: 1rem;
+}
+
+main-content .filter {
+  flex: 1;
+  text-align: center;
+  padding: 0.5rem 1rem;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+main-content .active {
+  background-color: black;
+  color: white;
+}
+
+main-content section {
+  margin-top: 1.2rem;
+}
+
+main-content section title {
+  display: block;
+  font-size: 1.5rem;
+}
+
+#itemsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  width: 100%;
+  overflow: visible;
+}
+
+main-content .items .item {
+  border: 1px solid black;
+  border-radius: 10px;
+  background: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: all 0.6s ease;
+}
+
+main-content .items .item:hover {
+  transform: translateY(-11px);
+  box-shadow: 0px 8px 28px black;
+}
+
+main-content .items .item img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  background: #f5f5f5;
+}
+
+main-content .items .item .info {
+  padding: 1rem;
+  flex-grow: 1;
+}
+
+main-content .items .item .row {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+main-content .items .item .colors {
+  display: flex;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+main-content .items .item .circle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+main-content .items .item button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  background: black;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  main aside {
+    width: 8rem;
+  }
+
+  main main-content {
+    margin-left: 8rem;
+  }
+
+  #itemsContainer {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  nav .nav-items {
+    display: none;
+  }
+
+  main {
+    flex-direction: column;
+    height: auto;
+  }
+
+  main aside {
+    position: relative;
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+    overflow-y: auto;
+    border-right: none;
+    border-bottom: 1px solid white;
+    padding-bottom: 1rem;
+  }
+
+  main main-content {
+    margin-left: 0;
+  }
+
+  #itemsContainer {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  main-content input {
+    font-size: 0.85rem;
+  }
+
+  main-content .filter {
+    font-size: 0.75rem;
+    padding: 0.4rem;
+  }
+
+  #itemsContainer {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+
+  main aside {
+    max-height: 200px;
+  }
+}
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+}
+
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: black;
+  color: white;
+  padding: 1rem;
+}
+
+.mobile-menu a {
+  padding: 0.8rem 0;
+  font-size: 1.2rem;
+  border-bottom: 1px solid #333;
+}
+
+.mobile-menu.show {
+  display: flex;
+}
+
+@media (max-width: 768px) {
+  nav .nav-items {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
